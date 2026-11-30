@@ -21,7 +21,6 @@ const ORDER = [
   "shipped",
   "measured",
   "outcome",
-  "differently",
 ] as const;
 
 function Body({ v }: { v: string | string[] }) {

@@ -239,7 +239,6 @@ export const site = {
     shipped: "What we shipped",
     measured: "How we measured it",
     outcome: "Outcome",
-    differently: "What I'd do differently",
   },
 
   beliefs: {

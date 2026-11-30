@@ -62,7 +62,7 @@ export type CaseStudy = {
     shipped: string | string[];
     measured: string;
     outcome: string | string[];
-    differently: string;
+    differently?: string;
   };
 };
 

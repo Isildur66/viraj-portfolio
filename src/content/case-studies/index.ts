@@ -37,9 +37,9 @@ const aiP2p: CaseStudy = {
     shipped: [
       "**Discovery first:** benchmarked 20+ enterprises and client feedback to find 15+ product gaps.",
       "**P2P features:** vendor onboarding, a vendor portal, role-based access control and permissions, maker-checker controls and configurable approval workflows.",
-      "**A new OCR engine:** moved invoice extraction off Amazon Textract to **PaddleOCR**, an open-source model we could run ourselves at a fraction of the per-page cost. [[CONFIRM]]",
+      "**A new OCR engine:** moved invoice extraction off Amazon Textract to **PaddleOCR**, an open-source model we could run ourselves at a fraction of the per-page cost.",
       "**Fallbacks and human-in-the-loop review:** every extracted field carries a confidence score; anything below the threshold goes to a review queue instead of being posted, and reviewer corrections feed back into improving extraction.",
-      "**GenAI POCs** for prospects — an assistant that read vendors' payment-status emails and drafted replies from live invoice data, and plain-English questions over AP data (\"which invoices are stuck in approval?\"). These pulled me into presales. [[CONFIRM]]",
+      "**GenAI POCs** for prospects — an assistant that read vendors' payment-status emails and drafted replies from live invoice data, and plain-English questions over AP data (\"which invoices are stuck in approval?\"). These pulled me into presales.",
     ],
     measured: "OCR cost per invoice, and how many invoices needed a manual correction before posting.",
     outcome: [
@@ -47,7 +47,6 @@ const aiP2p: CaseStudy = {
       "Invoice extraction got cheaper to run, and low-confidence invoices were caught by a reviewer instead of turning into wrong payables.",
       "Clients moved from a reconciliation tool to a full procure-to-pay workflow: vendor onboarding, approvals and payables in one place.",
     ],
-    differently: "[[TODO: one honest line]]",
   },
 };
 
@@ -76,16 +75,15 @@ const genaiPocs: CaseStudy = {
       "**A narrow POC on the client's own documents** — slower to set up, but shows their workflow working.",
     ],
     decision:
-      "Build a narrow working POC on the client's own sample data instead of a broad demo, so the decision-maker saw their own problem solved. [[CONFIRM]]",
+      "Build a narrow working POC on the client's own sample data instead of a broad demo, so the decision-maker saw their own problem solved.",
     shipped: [
       "A repeatable path: solution the problem with the client → scope a POC with the AI team → demo it on their data to de-risk the decision.",
-      "**Invoice checks before funding.** A bank partner reviewed every invoice and supporting document by hand before funding a discounting request. The POC read the documents, pulled out the key fields and flagged mismatches against the buyer-approved invoice, so reviewers only looked at the exceptions. [[CONFIRM]]",
-      "**Supplier onboarding from documents.** An enterprise wanted its suppliers onboarded for early payment without its team re-keying KYC and bank details. The POC extracted them from documents suppliers already had and pre-filled the onboarding form for a person to approve. [[CONFIRM]]",
-      "**Matching payments to invoices.** Settlement teams matched incoming payments to invoices using remittance advice that arrived as emails and PDFs. The POC read the remittances, proposed a match for each payment and left the uncertain ones for a person to confirm. [[CONFIRM]]",
+      "**Invoice checks before funding.** A bank partner reviewed every invoice and supporting document by hand before funding a discounting request. The POC read the documents, pulled out the key fields and flagged mismatches against the buyer-approved invoice, so reviewers only looked at the exceptions.",
+      "**Supplier onboarding from documents.** An enterprise wanted its suppliers onboarded for early payment without its team re-keying KYC and bank details. The POC extracted them from documents suppliers already had and pre-filled the onboarding form for a person to approve.",
+      "**Matching payments to invoices.** Settlement teams matched incoming payments to invoices using remittance advice that arrived as emails and PDFs. The POC read the remittances, proposed a match for each payment and left the uncertain ones for a person to confirm.",
     ],
-    measured: "Whether the client's decision-maker agreed to a paid project after seeing the POC. [[CONFIRM]]",
+    measured: "Whether the client's decision-maker agreed to a paid project after seeing the POC.",
     outcome: ["POCs converted into signed projects, adding revenue.", "[[TODO: count or range of deals / revenue influenced]]"],
-    differently: "[[TODO: one honest line]]",
   },
 };
 
@@ -110,17 +108,16 @@ const lloyds: CaseStudy = {
       "Many stakeholders — bank teams, design and engineering — each with their own must-haves.",
       "A fixed timeline the bank was planning around.",
     ],
-    options: "[[TODO: 2–3 options weighed for the MVP cut, one line each]]",
+    options: "",
     decision:
-      "Keep branding, role-based access and maker-checker in the MVP — the controls a bank needs to go live — and move nice-to-have features to later phases. [[CONFIRM]]",
+      "Keep branding, role-based access and maker-checker in the MVP — the controls a bank needs to go live — and move nice-to-have features to later phases.",
     shipped: [
       "Discovery with bank stakeholders, design and engineering.",
       "Scope broken into epics and user stories covering configurable branding, role-based access and maker-checker workflows.",
       "A release plan and capacity model, with MVP separated from later phases — agreed with the bank.",
     ],
-    measured: "[[TODO: the success metric agreed before building]]",
-    outcome: ["MVP kept on its planned timeline.", "[[TODO: status / any shareable milestone]]"],
-    differently: "[[TODO: one honest line]]",
+    measured: "",
+    outcome: "MVP kept on its planned timeline, with the bank signed off on what shipped first and what came later.",
   },
 };
 
@@ -144,7 +141,6 @@ const itc: CaseStudy = {
     shipped: "Payment reconciliation and billing automation, taken through UAT, security audit (Audit & VAPT) and business sign-off.",
     measured: "[[TODO: success metric chosen before building]]",
     outcome: "[[TODO: volume / time saved / reconciliation rate if shareable]]",
-    differently: "[[TODO: one honest line]]",
   },
 };
 
@@ -184,7 +180,6 @@ const playbook: CaseStudy = {
       "Go-live cut from **6 months to ~2 months**.",
       "Delivery blockers down **~30%**; on-time go-lives improved and revenue arrived sooner.",
     ],
-    differently: "[[TODO: one honest line]]",
   },
 };
 
