@@ -11,7 +11,9 @@ export type Stat = {
   value: number;
   decimals?: number;
   suffix?: string;
-  label: string;
+  kicker: string; // the theme that links the four stats, e.g. "Scale"
+  label: string; // a plain-language sentence that finishes the number
+  source: string; // where it comes from
 };
 
 export type Section = {

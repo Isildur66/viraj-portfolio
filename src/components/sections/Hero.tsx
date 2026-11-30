@@ -37,16 +37,21 @@ export function Hero() {
               <Rich text={h.oneLiner} />
             </p>
 
-            <dl className="mt-10 grid grid-cols-2 gap-y-6 sm:grid-cols-4 sm:divide-x sm:divide-line">
-              {h.stats.map((s, i) => (
-                <div key={s.label} className={`flex flex-col pr-4 ${i > 0 ? "sm:pl-5" : ""} ${i % 2 === 1 ? "border-l border-line pl-5 sm:border-l-0" : ""}`}>
-                  <dt className="label order-2 mt-2 text-[0.66rem] text-faint">{s.label}</dt>
-                  <dd className="-order-1 whitespace-nowrap font-display text-[1.9rem] leading-none text-fg sm:text-[2rem] xl:text-[2.3rem]">
-                    <StatCount stat={s} />
-                  </dd>
-                </div>
-              ))}
-            </dl>
+            <div className="mt-10">
+              <p className="label mb-3 text-faint">{h.statsTitle}</p>
+              <dl className="grid gap-px overflow-hidden rounded-lg border border-line bg-line sm:grid-cols-2">
+                {h.stats.map((s) => (
+                  <div key={s.kicker} className="flex flex-col bg-bg p-5">
+                    <dt className="label order-1 text-[0.66rem] text-accent">{s.kicker}</dt>
+                    <dd className="order-2 mt-2 whitespace-nowrap font-display text-[2.2rem] leading-none text-fg">
+                      <StatCount stat={s} />
+                    </dd>
+                    <dd className="order-3 mt-2 text-[0.95rem] leading-snug text-muted">{s.label}</dd>
+                    <dd className="order-4 mt-3 font-mono text-[0.7rem] text-faint">{s.source}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
 
             <div className="mt-10 flex flex-wrap items-center gap-3">
               <a
