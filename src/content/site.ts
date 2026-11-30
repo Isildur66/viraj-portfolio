@@ -155,7 +155,7 @@ export const site = {
     bio: [
       "I came to product through engineering. I studied Information Technology at K.J. Somaiya, and before I graduated I worked on a machine-learning model that screens for **Parkinson's disease from a person's voice**. I framed the problem, worked through the data and wrote the paper, which IEEE published. The headline accuracy was the easy part to report; most of what I learned came from the cases the model got wrong.",
       "My first job, at **Global PayEX**, was about making software work inside large companies. I implemented accounts-payable and receivables automation for clients like **ITC, JSW and KONE**: learning how their invoices and payments really moved, connecting our product to their ERPs, and taking it through testing, security audits and go-live. Over two years I led **7–8 of the company's biggest rollouts**, mostly on my own.",
-      "After that many rollouts, I kept seeing the same gaps, so I started taking them back to the product. I worked with the CEO on turning our accounts-payable tool into a **full procure-to-pay platform**, including invoice reading that hands unclear invoices to a person instead of guessing. I also built GenAI demos for prospects, which pulled me into sales conversations. That's when I knew I wanted to decide what gets built, not just deliver it. [[CONFIRM]]",
+      "After that many rollouts, I kept seeing the same gaps, so I started taking them back to the product. I worked with the CEO on turning our accounts-payable tool into a **full procure-to-pay platform**, including invoice reading that hands unclear invoices to a person instead of guessing. I also built GenAI demos for prospects, which pulled me into sales conversations. That's when I realised what I enjoy most: taking a problem apart and leading how we solve it. Product is the best seat for that — you solve the problem and hear straight back from the people it was for.",
       "Today I'm a Product Associate at **CredAble**. I own the requirements for an invoice-discounting product that lets enterprises and banks pay suppliers early, I'm the product owner for a white-labelled platform we're building for **Lloyds Bank**, and I work with our AI team on proofs of concept when a client brings a problem our product doesn't solve yet.",
     ],
     tags: [
@@ -219,7 +219,7 @@ export const site = {
         "I led implementation for the company's largest enterprise accounts and worked with the CEO to grow the AP product into an AI-assisted procure-to-pay platform.",
       bullets: [
         "Implemented AR/AP automation and ERP integrations enabling **₹500 Cr+ (~USD 60M) in monthly transaction processing**.",
-        "Cut go-live timelines from **6 months to ~2 months** by streamlining implementation workflows.",
+        "Cut go-live timelines from **6 months to ~2 months** with new implementation SOPs, a product configuration checklist, and going live on the base product before client change requests.",
         "**Single-handedly led end-to-end implementation of 7–8 of the organisation's largest projects** — requirements, product solutioning, user stories and journeys, stakeholder management and security audits (Audit & VAPT).",
         "Worked **directly with the CEO** to expand the AP product into **procure-to-pay (P2P)** and to improve its ML-OCR engine with fallbacks and human-in-the-loop review.",
         "Built **GenAI POCs** that moved me into **presales**, supporting new-business pitches. [[TODO: how many POCs, what they demoed, deals influenced]]",

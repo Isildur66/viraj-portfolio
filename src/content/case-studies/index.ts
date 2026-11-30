@@ -24,22 +24,28 @@ const aiP2p: CaseStudy = {
     constraints: [
       "Finance teams won't accept a wrong payable — one bad auto-posted invoice costs more trust than a hundred good ones save.",
       "OCR on real vendor invoices is never 100% right, so the design had to assume errors.",
+      "OCR cost is paid per page, so it grows with every invoice a client sends.",
       "Every new feature had to roll out across live client environments.",
     ],
-    options: "[[TODO: 2–3 options weighed for the OCR / P2P design, one line each]]",
+    options: [
+      "**Stay on Amazon Textract** — accurate, but the per-page bill grows with every client and every invoice.",
+      "**Switch to a cheaper open-source OCR model and auto-post everything** — cheaper, but more misreads reach finance.",
+      "**Switch to the cheaper model and route low-confidence reads to a person** — cheaper, and errors are caught before they become payables.",
+    ],
     decision:
-      "Route low-confidence OCR extractions to a human reviewer instead of auto-posting them. We traded some straight-through processing speed for accuracy that finance teams would actually trust. [[CONFIRM]]",
+      "Route low-confidence OCR extractions to a human reviewer instead of auto-posting them. We traded some straight-through processing speed for accuracy that finance teams would actually trust — and that made the cheaper model safe to use.",
     shipped: [
       "**Discovery first:** benchmarked 20+ enterprises and client feedback to find 15+ product gaps.",
       "**P2P features:** vendor onboarding, a vendor portal, role-based access control and permissions, maker-checker controls and configurable approval workflows.",
-      "**Fallbacks and human-in-the-loop review:** low-confidence extractions go to a review queue, and reviewer corrections feed back into improvement. [[TODO: confirm confidence-threshold logic and whether corrections were used for retraining]]",
-      "**ML-OCR improvements** for invoice extraction. [[TODO: what changed — model/vendor, field-level accuracy before → after, document types]]",
+      "**A new OCR engine:** moved invoice extraction off Amazon Textract to **PaddleOCR**, an open-source model we could run ourselves at a fraction of the per-page cost. [[CONFIRM]]",
+      "**Fallbacks and human-in-the-loop review:** every extracted field carries a confidence score; anything below the threshold goes to a review queue instead of being posted, and reviewer corrections feed back into improving extraction.",
       "**GenAI POCs** for prospects — an assistant that read vendors' payment-status emails and drafted replies from live invoice data, and plain-English questions over AP data (\"which invoices are stuck in approval?\"). These pulled me into presales. [[CONFIRM]]",
     ],
-    measured: "[[TODO: the success metric chosen before building — e.g. extraction accuracy, % straight-through, review-queue time]]",
+    measured: "OCR cost per invoice, and how many invoices needed a manual correction before posting.",
     outcome: [
       "15+ gaps identified and 10+ features shipped 0→1 across client environments.",
-      "[[TODO: adoption / accuracy / time-saved / deals-influenced numbers]]",
+      "Invoice extraction got cheaper to run, and low-confidence invoices were caught by a reviewer instead of turning into wrong payables.",
+      "Clients moved from a reconciliation tool to a full procure-to-pay workflow: vendor onboarding, approvals and payables in one place.",
     ],
     differently: "[[TODO: one honest line]]",
   },
@@ -154,21 +160,26 @@ const playbook: CaseStudy = {
   thumb: "playbook",
   blocks: {
     problem:
-      "Enterprise go-lives took about six months each. Every month of implementation was a month before the client started paying.",
+      "Enterprise go-lives took about six months each. Requirement gathering dragged on, and we tried to build every client-specific request before go-live — so every month of implementation was another month before the client started paying.",
     role: "I led end-to-end implementation for 7–8 of the company's largest projects and designed the process changes.",
     constraints: [
       "Every client had a different ERP and its own approval process.",
       "Security audits (Audit & VAPT) and business sign-off couldn't be skipped.",
     ],
-    options: "[[TODO: 2–3 options weighed, one line each]]",
-    decision:
-      "Standardise the steps every client repeats, and customise only where the client's process is genuinely different. [[CONFIRM]]",
-    shipped: [
-      "Standard requirement templates, solutioning, UAT and audit steps.",
-      "RAID logs and escalation frameworks to surface risks and dependencies early.",
-      "[[TODO: 2–3 concrete changes that drove the reduction — e.g. reusable integration templates, parallel UAT, pre-approved security checklist]]",
+    options: [
+      "**Keep building each client's full wish list before go-live** — clients get everything at once, but wait six months for it.",
+      "**Add more people to each implementation** — faster, but it doesn't fix the open-ended requirement phase.",
+      "**Go live on the base product first and deliver change requests after** — clients wait a little longer for custom pieces, but start using the product months earlier.",
     ],
-    measured: "Time from kickoff to go-live, and delivery blockers per project. [[CONFIRM]]",
+    decision:
+      "Go live on the base product first and deliver client-specific change requests in later releases. Clients waited longer for their customisations, but they started using — and paying for — the product months earlier.",
+    shipped: [
+      "**New SOPs for the whole implementation team**, so every rollout followed the same steps from kickoff to sign-off.",
+      "**A product configuration list** that turned open-ended requirement gathering into a checklist of what to configure — closing requirements much faster.",
+      "**Base product first, change requests later:** go-live no longer waited for custom development.",
+      "RAID logs and escalation frameworks to surface risks and dependencies early.",
+    ],
+    measured: "Time from kickoff to go-live, and delivery blockers per project.",
     outcome: [
       "Go-live cut from **6 months to ~2 months**.",
       "Delivery blockers down **~30%**; on-time go-lives improved and revenue arrived sooner.",

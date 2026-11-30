@@ -44,9 +44,7 @@ ${confirms.join("\n")}
 ## Not in the code
 - [ ] Add \`NEXT_PUBLIC_GA_ID\` in Vercel → Project → Settings → Environment Variables (GA4 setup: CLAUDE.md §7.1)
 - [ ] Mark \`resume_download\` and \`contact_click\` as Key events in GA4
-- [ ] Chess.com profile URL → \`site.beyond.chess.profileUrl\` (also added to JSON-LD automatically)
 - [ ] Optional headshot → \`public/headshot.jpg\` and set \`site.headshot = "/headshot.jpg"\`
-- [ ] The resume PDF in \`public/\` shows your phone number publicly — replace it with a version without the number if you prefer
 - [ ] Run Lighthouse (mobile) on the live Vercel URL and confirm ≥ 95 in all four categories
 `;
 writeFileSync(join(root, "TODO.md"), md);
