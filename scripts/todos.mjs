@@ -42,7 +42,7 @@ ${todos.join("\n")}
 ${confirms.join("\n")}
 
 ## Not in the code
-- [ ] Add \`NEXT_PUBLIC_GA_ID\` in Vercel → Project → Settings → Environment Variables (GA4 setup: CLAUDE.md §7.1)
+- [x] GA4 ID is set in \`.env.production\` (G-H652LKEF13); confirm visits appear in GA Realtime
 - [ ] Mark \`resume_download\` and \`contact_click\` as Key events in GA4
 - [ ] Optional headshot → \`public/headshot.jpg\` and set \`site.headshot = "/headshot.jpg"\`
 - [ ] Run Lighthouse (mobile) on the live Vercel URL and confirm ≥ 95 in all four categories
