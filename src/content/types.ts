@@ -23,7 +23,7 @@ export type Section = {
   intro?: string;
 };
 
-export type InfoCard = { title: string; body: string; emphasised?: boolean };
+export type InfoCard = { title: string; heading: string; body: string; emphasised?: boolean };
 
 export type Job = {
   company: string;

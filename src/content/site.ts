@@ -26,9 +26,9 @@ export const site = {
   headshot: "", // e.g. "/headshot.jpg" — empty shows the VL mark instead
 
   seo: {
-    title: "Viraj Lande — Product Manager | B2B SaaS & GenAI",
+    title: "Viraj Lande — Product Manager (APM / PM) | GenAI",
     description:
-      "Product Manager building B2B SaaS and AI-powered products — workflow automation, GenAI POCs and enterprise rollouts.",
+      "Product Manager who ships AI-powered products and enterprise rollouts — GenAI POCs, workflow automation and 0→1 features.",
     jobTitle: "Product Associate",
     worksFor: "CredAble",
     alumniOf: "K.J. Somaiya College of Engineering",
@@ -51,7 +51,7 @@ export const site = {
   },
 
   hero: {
-    eyebrow: "Product Manager · B2B SaaS · GenAI",
+    eyebrow: "Product Manager · GenAI · 0→1",
     status: "Open to APM & PM roles · Anywhere in the world",
     roles: ["Product Manager", "GenAI product builder", "Problem solver", "Implementation lead"],
     rolePrefix: "",
@@ -151,34 +151,33 @@ export const site = {
 
   about: {
     bio: [
-      "I came to product through engineering. I studied Information Technology at K.J. Somaiya, and before I graduated I worked on a machine-learning model that screens for **Parkinson's disease from a person's voice**. I framed the problem, worked through the data and wrote the paper, which IEEE published. The headline accuracy was the easy part to report; most of what I learned came from the cases the model got wrong.",
-      "My first job, at **Global PayEX**, was about making software work inside large companies. I implemented accounts-payable and receivables automation for clients like **ITC, JSW and KONE**: learning how their invoices and payments really moved, connecting our product to their ERPs, and taking it through testing, security audits and go-live. Over two years I led **7–8 of the company's biggest rollouts**, mostly on my own.",
-      "After that many rollouts, I kept seeing the same gaps, so I started taking them back to the product. I worked with the CEO on turning our accounts-payable tool into a **full procure-to-pay platform**, including invoice reading that hands unclear invoices to a person instead of guessing. I also built GenAI demos for prospects, which pulled me into sales conversations. That's when I realised what I enjoy most: taking a problem apart and leading how we solve it. Product is the best seat for that — you solve the problem and hear straight back from the people it was for.",
-      "Today I'm a Product Associate at **CredAble**. I own the requirements for an invoice-discounting product that lets enterprises and banks pay suppliers early, I'm the product owner for a white-labelled platform we're building for **Lloyds Bank**, and I work with our AI team on proofs of concept when a client brings a problem our product doesn't solve yet.",
+      "I'm an **engineer who chose product**. I like owning a problem end to end — from the first confused conversation to the fix that actually lands.",
+      "I started out building ML models in college, then spent two years at **Global PayEX** getting software to work inside companies like **ITC, JSW and KONE**. Seeing the same gaps rollout after rollout is what pulled me into product.",
+      "Today at **CredAble** I own requirements for an invoice-discounting product, I'm product owner for a white-label platform for **Lloyds Bank**, and I build **GenAI proofs of concept** with our AI team.",
     ],
-    tags: [
-      "Fintech",
-      "Accounts Payable / P2P",
-      "Accounts Receivable",
-      "Supply chain finance",
-      "B2B SaaS",
-      "Payments",
-      "ERP & API integrations",
-      "GenAI",
-      "Applied ML",
-    ],
+    tags: ["Fintech", "B2B SaaS", "Enterprise rollouts", "GenAI", "Workflow automation", "SQL", "Figma", "Lovable", "Jira"],
     cards: [
       {
         title: "Currently",
-        body: "Product Associate at CredAble — invoice discounting for enterprises and banks, and GenAI proofs of concept",
+        heading: "Product Associate @ CredAble",
+        body: "Invoice discounting, a Lloyds Bank platform and GenAI POCs. Mumbai.",
         emphasised: true,
       },
-      { title: "Before that", body: "Business Analyst / Project Manager at Global PayEX (2024–26) — led AP/AR automation rollouts for ITC, JSW, KONE and others" },
+      {
+        title: "Before that",
+        heading: "BA / PM @ Global PayEX",
+        body: "Led 7–8 enterprise rollouts for ITC, JSW, KONE and others.",
+      },
       {
         title: "Education",
-        body: "B.Tech in Information Technology, K.J. Somaiya College of Engineering (2020–24), CGPA 8.53 · Certified Scrum Product Owner",
+        heading: "B.Tech IT, K.J. Somaiya",
+        body: "2020–24 · CGPA 8.53 · Certified Scrum Product Owner",
       },
-      { title: "Open to", body: "APM and PM roles in fintech, B2B SaaS and AI-first products — anywhere in the world, on-site or remote" },
+      {
+        title: "Open to",
+        heading: "APM · PM roles",
+        body: "Any industry, anywhere in the world — on-site or remote.",
+      },
     ] satisfies InfoCard[],
   },
 

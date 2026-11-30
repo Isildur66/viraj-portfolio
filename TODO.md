@@ -20,10 +20,10 @@ and **hidden in production**, so the live site never shows them. To preview them
 - [ ] one honest line — `src/content/case-studies/index.ts:147`
 - [ ] one honest line — `src/content/case-studies/index.ts:187`
 - [ ] professional headshot, square, ≥ 800px → /public/headshot.jpg — `src/content/site.ts:100`
-- [ ] number of POCs / deals won / revenue impact, even as ranges or % — `src/content/site.ts:204`
-- [ ] how many POCs, what they demoed, deals influenced — `src/content/site.ts:223`
-- [ ] confirm/add libraries — `src/content/site.ts:335`
-- [ ] optional third interest — or leave empty for a 2-column layout — `src/content/site.ts:375`
+- [ ] number of POCs / deals won / revenue impact, even as ranges or % — `src/content/site.ts:203`
+- [ ] how many POCs, what they demoed, deals influenced — `src/content/site.ts:222`
+- [ ] confirm/add libraries — `src/content/site.ts:334`
+- [ ] optional third interest — or leave empty for a 2-column layout — `src/content/site.ts:374`
 
 ## Draft copy to confirm (9)
 - [ ] Confirm: "**A new OCR engine:** moved invoice extraction off Amazon Textract to **PaddleOCR**, an open-source model we c…" — `src/content/case-studies/index.ts:40`
