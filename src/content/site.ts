@@ -26,13 +26,13 @@ export const site = {
   headshot: "", // e.g. "/headshot.jpg" — empty shows the VL mark instead
 
   seo: {
-    title: "Viraj Lande — Product Manager | Fintech & GenAI",
+    title: "Viraj Lande — Product Manager | B2B SaaS & GenAI",
     description:
-      "Product Manager building B2B fintech and AI-powered products — AP/P2P automation, GenAI POCs and published ML research.",
+      "Product Manager building B2B SaaS and AI-powered products — workflow automation, GenAI POCs and enterprise rollouts.",
     jobTitle: "Product Associate",
     worksFor: "CredAble",
     alumniOf: "K.J. Somaiya College of Engineering",
-    ogLine: "₹500 Cr+ / month processed · 6 → 2 months go-live · 97.05% ML model (IEEE)",
+    ogLine: "10+ features shipped 0→1 · 6 → 2 months go-live · GenAI POCs",
   },
 
   nav: {
@@ -51,12 +51,12 @@ export const site = {
   },
 
   hero: {
-    eyebrow: "Product Manager · Fintech · GenAI",
+    eyebrow: "Product Manager · B2B SaaS · GenAI",
     status: "Open to APM & PM roles · Anywhere in the world",
-    roles: ["Product Manager", "Fintech builder", "GenAI solutioner", "ML researcher", "Implementation lead"],
+    roles: ["Product Manager", "GenAI product builder", "Problem solver", "Implementation lead"],
     rolePrefix: "",
     oneLiner:
-      "PRDs, enterprise rollouts, bank MVPs, GenAI demos, a published ML model — I've owned each of them. That range is how I turn messy finance workflows into products people trust.",
+      "PRDs, enterprise rollouts, bank MVPs, GenAI demos, a published ML model — I've owned each of them. That range is how I turn messy enterprise workflows into products people trust.",
     statsTitle: "The short version",
     stats: [
       {
@@ -84,7 +84,7 @@ export const site = {
         source: "After I rebuilt our implementation playbook",
       },
       {
-        kicker: "AI depth",
+        kicker: "Research",
         value: 97.05,
         decimals: 2,
         suffix: "%",
@@ -105,7 +105,6 @@ export const site = {
     "Fintech",
     "Accounts Payable & P2P",
     "GenAI POCs",
-    "ML Researcher",
     "Human-in-the-loop AI",
     "CSPO",
     "Presales",
@@ -131,15 +130,14 @@ export const site = {
     ai: {
       id: "ai-ml",
       label: "04 · O-O — AI & ML",
-      headline: "AI that a CFO can trust.",
-      intro: "I treat AI as a product capability with failure modes — not a feature to bolt on.",
+      headline: "AI that earns trust.",
+      intro: "AI will get things wrong. I design for that from day one.",
     },
     research: {
       id: "research",
       label: "05 · d4 — Research",
-      headline: "Before product, I built models.",
-      intro:
-        "A published IEEE paper on detecting Parkinson's disease from speech — and what it taught me about how models fail.",
+      headline: "Where I first met ML.",
+      intro: "A college research project on spotting Parkinson's disease from speech, published by IEEE.",
     },
     toolkit: { id: "toolkit", label: "06 · Re1 — Toolkit", headline: "The kit I bring to the table." },
     beyond: { id: "beyond", label: "07 · h3 — Beyond work", headline: "Off the clock." },
@@ -256,23 +254,23 @@ export const site = {
   ai: {
     principles: [
       {
-        title: "Design for the low-confidence case",
-        body: "An OCR model will misread some invoices. I designed fallbacks and human-in-the-loop review so a wrong extraction never becomes a wrong payment.",
+        title: "Plan for the unsure cases",
+        body: "When the model isn't confident, a person checks before anything is posted.",
         source: "CS-1 · AI-assisted P2P",
       },
       {
-        title: "Prove value with a POC before a roadmap",
-        body: "A working demo on the client's own problem settles more questions than a deck. My GenAI POCs pulled me into presales at Global PayEX and CredAble.",
+        title: "Show it working first",
+        body: "A demo on the client's own data beats a roadmap slide.",
         source: "CS-1 · CS-2",
       },
       {
-        title: "Controls are a feature in fintech",
-        body: "Automation only ships if finance can govern it. RBAC, maker-checker and configurable approvals wrap every automated step.",
+        title: "Controls ship with automation",
+        body: "Approvals and access rules come built in, not bolted on later.",
         source: "CS-1 · CS-3",
       },
       {
-        title: "I've built the models myself",
-        body: "Feature selection, class imbalance, ensembles — I know where models break because I've broken them.",
+        title: "Know how models fail",
+        body: "My research project taught me how skewed data and overfitting can fool a model.",
         source: "Research · IEEE",
       },
     ] satisfies Principle[],

@@ -20,10 +20,10 @@ and **hidden in production**, so the live site never shows them. To preview them
 - [ ] one honest line — `src/content/case-studies/index.ts:147`
 - [ ] one honest line — `src/content/case-studies/index.ts:187`
 - [ ] professional headshot, square, ≥ 800px → /public/headshot.jpg — `src/content/site.ts:100`
-- [ ] number of POCs / deals won / revenue impact, even as ranges or % — `src/content/site.ts:206`
-- [ ] how many POCs, what they demoed, deals influenced — `src/content/site.ts:225`
-- [ ] confirm/add libraries — `src/content/site.ts:337`
-- [ ] optional third interest — or leave empty for a 2-column layout — `src/content/site.ts:377`
+- [ ] number of POCs / deals won / revenue impact, even as ranges or % — `src/content/site.ts:204`
+- [ ] how many POCs, what they demoed, deals influenced — `src/content/site.ts:223`
+- [ ] confirm/add libraries — `src/content/site.ts:335`
+- [ ] optional third interest — or leave empty for a 2-column layout — `src/content/site.ts:375`
 
 ## Draft copy to confirm (9)
 - [ ] Confirm: "**A new OCR engine:** moved invoice extraction off Amazon Textract to **PaddleOCR**, an open-source model we c…" — `src/content/case-studies/index.ts:40`
@@ -34,7 +34,7 @@ and **hidden in production**, so the live site never shows them. To preview them
 - [ ] Confirm: "**Matching payments to invoices.** Settlement teams matched incoming payments to invoices using remittance adv…" — `src/content/case-studies/index.ts:84`
 - [ ] Confirm: "measured: "Whether the client's decision-maker agreed to a paid project after seeing the POC.…" — `src/content/case-studies/index.ts:86`
 - [ ] Confirm: "Keep branding, role-based access and maker-checker in the MVP — the controls a bank needs to go live — and mov…" — `src/content/case-studies/index.ts:115`
-- [ ] Confirm: "intro: "I reply within a day.…" — `src/content/site.ts:150`
+- [ ] Confirm: "intro: "I reply within a day.…" — `src/content/site.ts:148`
 
 ## Not in the code
 - [ ] Add `NEXT_PUBLIC_GA_ID` in Vercel → Project → Settings → Environment Variables (GA4 setup: CLAUDE.md §7.1)
