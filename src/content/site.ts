@@ -16,7 +16,7 @@ import { caseStudies } from "./case-studies";
  */
 
 export const site = {
-  url: "https://virajlande.vercel.app",
+  url: "https://viraj-portfolio-7jrg.vercel.app",
   name: "Viraj Lande",
   firstName: "Viraj",
   lastName: "Lande",
