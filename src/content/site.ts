@@ -70,19 +70,18 @@ export const site = {
       },
       {
         kicker: "Scale",
-        prefix: "₹",
-        value: 500,
-        suffix: " Cr+",
-        label: "in payments processed every month through AR/AP automation I implemented",
-        source: "≈ USD 60M a month",
+        value: 10,
+        suffix: "+",
+        label: "enterprise clients I've taken from requirements to go-live",
+        source: "7–8 at Global PayEX · 3 at CredAble",
       },
       {
         kicker: "Speed",
         prefix: "6 → ",
         value: 2,
         suffix: " months",
-        label: "enterprise go-live time, after I standardised how we run implementations",
-        source: "Across 7–8 flagship rollouts",
+        label: "to take a new enterprise client live",
+        source: "After I rebuilt our implementation playbook",
       },
       {
         kicker: "AI depth",
@@ -154,8 +153,10 @@ export const site = {
 
   about: {
     bio: [
-      "I'm a Product Associate at **CredAble**, where I own requirement solutioning and implementation for a fintech product that helps enterprises and banks with **invoice discounting on the payables side**. Before that, at **Global PayEX**, I ran end-to-end implementation for **7–8 of the company's largest enterprise accounts** largely on my own, and worked directly with the CEO to evolve our Accounts Payable product into a broader, **AI-assisted procure-to-pay platform**.",
-      "I studied Information Technology at K.J. Somaiya College of Engineering, where I **published an IEEE paper** on detecting Parkinson's disease from speech using machine learning. That mix — enterprise workflows on one side, ML on the other — is how I approach product today: **find the messy manual step, decide where AI genuinely helps, and design the guardrails** (fallbacks, human review, maker-checker) that make it safe for a bank or a CFO to trust.",
+      "I came to product through engineering. I studied Information Technology at K.J. Somaiya, and before I graduated I worked on a machine-learning model that screens for **Parkinson's disease from a person's voice**. I framed the problem, worked through the data and wrote the paper, which IEEE published. The headline accuracy was the easy part to report; most of what I learned came from the cases the model got wrong.",
+      "My first job, at **Global PayEX**, was about making software work inside large companies. I implemented accounts-payable and receivables automation for clients like **ITC, JSW and KONE**: learning how their invoices and payments really moved, connecting our product to their ERPs, and taking it through testing, security audits and go-live. Over two years I led **7–8 of the company's biggest rollouts**, mostly on my own.",
+      "After that many rollouts, I kept seeing the same gaps, so I started taking them back to the product. I worked with the CEO on turning our accounts-payable tool into a **full procure-to-pay platform**, including invoice reading that hands unclear invoices to a person instead of guessing. I also built GenAI demos for prospects, which pulled me into sales conversations. That's when I knew I wanted to decide what gets built, not just deliver it. [[CONFIRM]]",
+      "Today I'm a Product Associate at **CredAble**. I own the requirements for an invoice-discounting product that lets enterprises and banks pay suppliers early, I'm the product owner for a white-labelled platform we're building for **Lloyds Bank**, and I work with our AI team on proofs of concept when a client brings a problem our product doesn't solve yet.",
     ],
     tags: [
       "Fintech",
@@ -171,13 +172,13 @@ export const site = {
     cards: [
       {
         title: "Currently",
-        body: "Product Associate @ CredAble — AP-side invoice discounting product + AI POCs",
+        body: "Product Associate at CredAble — invoice discounting for enterprises and banks, and GenAI proofs of concept",
         emphasised: true,
       },
-      { title: "Background", body: "BA / PM @ Global PayEX — AR/AP automation, ERP integrations, presales" },
+      { title: "Before that", body: "Business Analyst / Project Manager at Global PayEX (2024–26) — led AP/AR automation rollouts for ITC, JSW, KONE and others" },
       {
         title: "Education",
-        body: "B.Tech, Information Technology — K.J. Somaiya College of Engineering (2020–2024), CGPA 8.53 · CSPO (Scrum Alliance)",
+        body: "B.Tech in Information Technology, K.J. Somaiya College of Engineering (2020–24), CGPA 8.53 · Certified Scrum Product Owner",
       },
       { title: "Open to", body: "APM and PM roles in fintech, B2B SaaS and AI-first products — anywhere in the world, on-site or remote" },
     ] satisfies InfoCard[],

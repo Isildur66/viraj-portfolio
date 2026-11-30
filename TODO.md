@@ -31,26 +31,27 @@ and **hidden in production**, so the live site never shows them. To preview them
 - [ ] 2–3 options weighed, one line each — `src/content/case-studies/index.ts:153`
 - [ ] 2–3 concrete changes that drove the reduction — e.g. reusable integration templates, parallel UAT, pre-approved security checklist — `src/content/case-studies/index.ts:159`
 - [ ] one honest line — `src/content/case-studies/index.ts:166`
-- [ ] professional headshot, square, ≥ 800px → /public/headshot.jpg — `src/content/site.ts:71`
-- [ ] number of POCs / deals won / revenue impact, even as ranges or % — `src/content/site.ts:175`
-- [ ] how many POCs, what they demoed, deals influenced — `src/content/site.ts:194`
-- [ ] AI tools Viraj uses day-to-day, e.g. Claude, ChatGPT, n8n, Lovable, Cursor — `src/content/site.ts:255`
-- [ ] conference name, year — `src/content/site.ts:260`
-- [ ] author list in order — `src/content/site.ts:263`
-- [ ] confirm/add libraries — `src/content/site.ts:305`
-- [ ] Chess.com username + time control (blitz / rapid / bullet) — `src/content/site.ts:329`
-- [ ] favourite opening — `src/content/site.ts:332`
-- [ ] current book — `src/content/site.ts:338`
-- [ ] 3–5 favourite books — `src/content/site.ts:340`
-- [ ] optional third interest — or leave empty for a 2-column layout — `src/content/site.ts:345`
+- [ ] professional headshot, square, ≥ 800px → /public/headshot.jpg — `src/content/site.ts:100`
+- [ ] number of POCs / deals won / revenue impact, even as ranges or % — `src/content/site.ts:206`
+- [ ] how many POCs, what they demoed, deals influenced — `src/content/site.ts:225`
+- [ ] AI tools Viraj uses day-to-day, e.g. Claude, ChatGPT, n8n, Lovable, Cursor — `src/content/site.ts:286`
+- [ ] conference name, year — `src/content/site.ts:291`
+- [ ] author list in order — `src/content/site.ts:294`
+- [ ] confirm/add libraries — `src/content/site.ts:336`
+- [ ] Chess.com username + time control (blitz / rapid / bullet) — `src/content/site.ts:360`
+- [ ] favourite opening — `src/content/site.ts:363`
+- [ ] current book — `src/content/site.ts:369`
+- [ ] 3–5 favourite books — `src/content/site.ts:371`
+- [ ] optional third interest — or leave empty for a 2-column layout — `src/content/site.ts:376`
 
-## Draft copy to confirm (6)
+## Draft copy to confirm (7)
 - [ ] Confirm: "Route low-confidence OCR extractions to a human reviewer instead of auto-posting them. We traded some straight…" — `src/content/case-studies/index.ts:31`
 - [ ] Confirm: "Build a narrow working POC on the client's own sample data instead of a broad demo, so the decision-maker saw …" — `src/content/case-studies/index.ts:65`
 - [ ] Confirm: "Keep branding, role-based access and maker-checker in the MVP — the controls a bank needs to go live — and mov…" — `src/content/case-studies/index.ts:99`
 - [ ] Confirm: "Standardise the steps every client repeats, and customise only where the client's process is genuinely differe…" — `src/content/case-studies/index.ts:155`
 - [ ] Confirm: "measured: "Time from kickoff to go-live, and delivery blockers per project.…" — `src/content/case-studies/index.ts:161`
-- [ ] Confirm: "intro: "I reply within a day.…" — `src/content/site.ts:121`
+- [ ] Confirm: "intro: "I reply within a day.…" — `src/content/site.ts:150`
+- [ ] Confirm: "After that many rollouts, I kept seeing the same gaps, so I started taking them back to the product. I worked …" — `src/content/site.ts:158`
 
 ## Not in the code
 - [ ] Add `NEXT_PUBLIC_GA_ID` in Vercel → Project → Settings → Environment Variables (GA4 setup: CLAUDE.md §7.1)
