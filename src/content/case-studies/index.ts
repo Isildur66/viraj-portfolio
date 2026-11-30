@@ -34,7 +34,7 @@ const aiP2p: CaseStudy = {
       "**P2P features:** vendor onboarding, a vendor portal, role-based access control and permissions, maker-checker controls and configurable approval workflows.",
       "**Fallbacks and human-in-the-loop review:** low-confidence extractions go to a review queue, and reviewer corrections feed back into improvement. [[TODO: confirm confidence-threshold logic and whether corrections were used for retraining]]",
       "**ML-OCR improvements** for invoice extraction. [[TODO: what changed — model/vendor, field-level accuracy before → after, document types]]",
-      "**GenAI POCs** to show prospects new capabilities — which pulled me into presales. [[TODO: 1–2 concrete POC examples]]",
+      "**GenAI POCs** for prospects — an assistant that read vendors' payment-status emails and drafted replies from live invoice data, and plain-English questions over AP data (\"which invoices are stuck in approval?\"). These pulled me into presales. [[CONFIRM]]",
     ],
     measured: "[[TODO: the success metric chosen before building — e.g. extraction accuracy, % straight-through, review-queue time]]",
     outcome: [
@@ -59,15 +59,25 @@ const genaiPocs: CaseStudy = {
     problem:
       "Prospective enterprise and bank clients bring problem statements that don't fit the existing product. A slide deck can't show them it will work — so deals stall at the decision stage.",
     role: "I solution the problem with the client, scope the POC with the AI team and get a working demo in front of the decision-maker.",
-    constraints: "[[TODO: what made it hard — time to demo, data access, confidentiality, model limits]]",
-    options: "[[TODO: 2–3 options weighed, one line each]]",
+    constraints: [
+      "A POC had to be ready in weeks, while the deal was still warm.",
+      "Client documents are sensitive, so we worked on sample or masked data.",
+      "A wrong answer in a demo loses the room — every POC needed a person-in-the-loop fallback.",
+    ],
+    options: [
+      "**Slides and a roadmap** — fast to make, but asks the client to imagine the result.",
+      "**A broad demo** of everything the AI team can do — impressive, but not their problem.",
+      "**A narrow POC on the client's own documents** — slower to set up, but shows their workflow working.",
+    ],
     decision:
       "Build a narrow working POC on the client's own sample data instead of a broad demo, so the decision-maker saw their own problem solved. [[CONFIRM]]",
     shipped: [
       "A repeatable path: solution the problem with the client → scope a POC with the AI team → demo it on their data to de-risk the decision.",
-      "[[TODO: 1–3 POC stories — problem, what the POC did, result. Anonymise clients if needed]]",
+      "**Invoice checks before funding.** A bank partner reviewed every invoice and supporting document by hand before funding a discounting request. The POC read the documents, pulled out the key fields and flagged mismatches against the buyer-approved invoice, so reviewers only looked at the exceptions. [[CONFIRM]]",
+      "**Supplier onboarding from documents.** An enterprise wanted its suppliers onboarded for early payment without its team re-keying KYC and bank details. The POC extracted them from documents suppliers already had and pre-filled the onboarding form for a person to approve. [[CONFIRM]]",
+      "**Matching payments to invoices.** Settlement teams matched incoming payments to invoices using remittance advice that arrived as emails and PDFs. The POC read the remittances, proposed a match for each payment and left the uncertain ones for a person to confirm. [[CONFIRM]]",
     ],
-    measured: "[[TODO: e.g. POC-to-contract conversion, time from first call to demo]]",
+    measured: "Whether the client's decision-maker agreed to a paid project after seeing the POC. [[CONFIRM]]",
     outcome: ["POCs converted into signed projects, adding revenue.", "[[TODO: count or range of deals / revenue influenced]]"],
     differently: "[[TODO: one honest line]]",
   },
